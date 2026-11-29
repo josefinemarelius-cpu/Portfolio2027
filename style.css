@@ -246,7 +246,7 @@ main:focus{outline:none}
 .s211{position: absolute; top: 8px; left: 80%; width: 16px; height: 46px; background: #C9A877; border: 1.5px solid var(--ink); border-radius: 3px; z-index: 2; box-sizing: border-box}
 .s212{display: block; position: relative; width: 92%; margin: 0; height: auto; transform: rotate(0deg); transform-origin: top center; filter: drop-shadow(0 14px 14px rgba(42,33,24,0.25))}
 .s213{flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 0; max-width: 24.6em}
-.s214{margin: 0; font-size: 1.25rem; text-align: center; align-self: center}
+.s214{margin: 0; font-size: 1.25rem; text-align: center; align-self: center;}
 .s215{color: var(--ink); font-weight: 700}
 .s216{position: relative; border-top: 1.5px solid var(--ink); background: var(--about)}
 .s217{max-width: 1200px; margin: 0 auto; padding-left: 32px; padding-right: 32px; box-sizing: border-box; position: relative; padding-top: 80px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center}
