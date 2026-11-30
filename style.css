@@ -263,7 +263,7 @@ main:focus{outline:none}
 .s228{transform: rotate(-3deg)}
 .s229{display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 75% 40%}
 .s230{max-width: 1200px; margin: 0 auto; padding-left: 32px; padding-right: 32px; box-sizing: border-box; padding-top: 80px; padding-bottom: 32px; display: flex; flex-direction: column; gap: 32px}
-.s231{margin: 0; font-family: 'Josefine Hand', 'Caveat', 'Comic Sans MS', cursive; font-weight: 500; font-size: 1.875rem; color: var(--note); transform: rotate(-2deg); line-height: 1; height: 24px}
+.s231{margin: 0; font-family: 'Josefine Hand', 'Caveat', 'Comic Sans MS', cursive; font-weight: 500; font-size: 1.875rem; color: var(--note); transform: rotate(-0.5deg); line-height: 1; height: 24px}
 .s232{margin: 0; font-size: 1.25rem; max-width: 36em}
 .s233{display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 40px 32px}
 .s234{position: relative; transform: rotate(-3deg); background: #FFFFFF; padding: 10px 10px 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.2)}
