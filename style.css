@@ -319,3 +319,5 @@ main:focus{outline:none}
 .s284{display: block; width: 100%; max-width: 260px; height: auto}
 .s285{margin: 8px 0 0; font-size: 1.25rem; line-height: 1.6; font-weight: 700}
 .s286{margin: 0; padding-left: 1.2em; font-size: 1.25rem; line-height: 1.6; max-width: 40em; display: flex; flex-direction: column; gap: 6px}
+@media (max-width:720px){.s231{height:auto;line-height:1.15;padding-left:4px}}
+.s178{hyphens:manual;-webkit-hyphens:manual}
