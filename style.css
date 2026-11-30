@@ -329,3 +329,4 @@ main .s137>.s129+p.s140{margin-top:2px!important}
 .s144{margin-top:40px;row-gap:64px}.s147{align-items:flex-start}@media (max-width:620px){.s147{aspect-ratio:auto}}
 .s145{gap:6px}
 .s147 .s148{margin-top:-6px}
+.s260>li{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:10px}.s260>li>.s261,.s260 .s263{display:contents}main .s260 .s265{margin-top:0!important;align-self:start}.s260 .s264{align-self:start}
