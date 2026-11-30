@@ -212,7 +212,7 @@ main:focus{outline:none}
 .s177{max-width: 1200px; margin: 0 auto; padding-left: 32px; padding-right: 32px; box-sizing: border-box; padding-top: 24px; padding-bottom: 64px; display: flex; flex-direction: column; gap: 36px}
 .s178{margin: 0; font-family: 'Source Serif 4', 'Source Serif 4 Variable', Georgia, serif; font-weight: 600; font-size: calc(clamp(2.5rem, 5vw, 3.75rem) * 1.1)}
 .s179{list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px}
-.s180{width: 52px; height: 52px}
+.s180{width: 68px; height: 68px; margin: -6px 0 -4px -6px}
 .s181{margin: 0; font-size: 1.0625rem; line-height: 1.6}
 .s182{background: var(--band); box-shadow: 0 0 0 100vmax var(--band); clip-path: inset(0 -100vmax); max-width: 1200px; margin: 0 auto; padding-left: 32px; padding-right: 32px; box-sizing: border-box; padding-top: 72px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 112px}
 .s183{display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px}
