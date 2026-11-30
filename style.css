@@ -337,3 +337,4 @@ main .s137>.s129+p.s140{margin-top:2px!important}
 .s40:hover,.s97:hover,.s171:hover,.s201:hover{background:var(--btnhover);transform:translateY(-2px);box-shadow:0 8px 16px -8px rgba(17,26,46,.55)}
 .s40:active,.s97:active,.s171:active,.s201:active{transform:translateY(0);box-shadow:none}
 @media (prefers-reduced-motion:reduce){.s40,.s97,.s171,.s201{transition:background-color .15s ease}.s40:hover,.s97:hover,.s171:hover,.s201:hover{transform:none}}
+nav a{text-decoration-skip-ink:none}
