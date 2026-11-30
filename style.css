@@ -4,6 +4,7 @@
    ================================================ */
 
 @font-face{font-family:'Source Serif 4';src:url(fonts/source-serif-4.woff2) format('woff2');font-weight:500 700;font-style:normal;font-display:swap}@font-face{font-family:'Atkinson Hyperlegible';src:url(fonts/atkinson-hyperlegible-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:'Atkinson Hyperlegible';src:url(fonts/atkinson-hyperlegible-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+img{height:auto}
 /* ---------- Base, themes and shared components ---------- */
 .th-light{--ink:#1D2E4D;--bg:#FBF8F6;--onbtn:#FFFFFF;--note:#922512;--btn:#9A2716;--focus:#9DB8E6;--green:#2C528A;--ongreen:#FFFFFF;--card:#264878;--band:#EEF2FA;--about:#2C528A;--onabout:#FFFFFF;--earline:rgba(29,46,77,0.25);--rope1:#7A5634;--rope2:#A07B55;--rope3:#5A3D22;--btn2bg:#FFFFFF;--btn2fg:#1D2E4D;--handgreen:#FFFFFF}
 .th-dark{--ink:#F2F5FB;--bg:#111A2E;--onbtn:#111A2E;--note:#FFB3A6;--btn:#FFB3A6;--focus:#3B6BB5;--green:#1B355E;--ongreen:#F2F5FB;--card:#16304F;--band:#18243D;--about:#1B355E;--onabout:#F2F5FB;--earline:rgba(238,241,240,0.45);--rope1:#FFB3A6;--rope2:#F6EEDC;--rope3:#C9B48C;--btn2bg:#FFB3A6;--btn2fg:#111A2E;--handgreen:#FFC2B8}
@@ -208,7 +209,7 @@ main:focus{outline:none}
 .s172{flex: 1 1 400px; display: flex; flex-direction: column; align-items: center; gap: 14px}
 .s173{position: relative; width: 100%; display: flex; justify-content: center; padding: 20px 0}
 .s174{position: relative; width: min(360px, 88%); aspect-ratio: 4 / 5; border-radius: 50%; border: 1.5px solid var(--ink); padding: 12px; box-sizing: border-box; background: transparent}
-.s175{display: block; width: 100%; height: 100%; object-fit: cover; object-position: 33% 18%; border-radius: 50%}
+.s175{display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; border-radius: 50%}
 .s176{position: absolute; left: -24%; top: -20.8%; width: 148%; height: 141.6%; pointer-events: none; z-index: 2; filter: drop-shadow(0 4px 8px rgba(10,18,40,0.4))}
 .s177{max-width: 1200px; margin: 0 auto; padding-left: 32px; padding-right: 32px; box-sizing: border-box; padding-top: 24px; padding-bottom: 64px; display: flex; flex-direction: column; gap: 36px}
 .s178{margin: 0; font-family: 'Source Serif 4', 'Source Serif 4 Variable', Georgia, serif; font-weight: 600; font-size: calc(clamp(2.5rem, 5vw, 3.75rem) * 1.1)}
