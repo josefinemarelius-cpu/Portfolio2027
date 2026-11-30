@@ -156,10 +156,10 @@
   var cardCategories = [
     ['ux', 'brand'],      // 0 Foodsharing Sweden
     ['ux'],               // 1 Underbara Unge
-    ['brand', 'graphic'], // 2 Tao Teaware
+    ['product', 'graphic'], // 2 Tao Teaware
     ['graphic', 'motion'],// 3 Byteatern
     ['motion'],           // 4 ToxicCorp
-    ['graphic'],          // 5 Hotel & Restaurant Guide
+    ['graphic', 'product'], // 5 Hotel & Restaurant Guide
     ['ux', 'brand']       // 6 Behind the scenes
   ];
 
