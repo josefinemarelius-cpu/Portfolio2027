@@ -322,4 +322,4 @@ main:focus{outline:none}
 @media (max-width:720px){.s231{height:auto;line-height:1.15;padding-left:4px}}
 .s178{hyphens:manual;-webkit-hyphens:manual;line-height:1.1}
 @media (max-width:799px){.s186{padding-left:0}.s205{justify-content:flex-start}.s214{text-align:left;align-self:flex-start}}
-@media (max-width:700px){.s108{height:auto;aspect-ratio:1.95;object-fit:cover}}
+.s107>picture{display:block;width:100%}@media (max-width:700px){.s108{height:auto}}
