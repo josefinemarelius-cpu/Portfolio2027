@@ -342,3 +342,8 @@ nav a{text-decoration-skip-ink:none}
 
 .btn-outline{background:transparent;color:var(--ink);border:2px solid var(--ink)}
 .ongoing{display:inline-block;margin-left:8px;padding:2px 10px;border:1.5px solid currentColor;border-radius:999px;font-size:.8125rem;letter-spacing:.06em;vertical-align:.1em}
+:is(#tkn-work,#tkn-work-sv) .s195{margin:0 0 10px}
+:is(#tkn-work,#tkn-work-sv) .s196{margin:0 0 20px!important}
+:is(#tkn-work,#tkn-work-sv) .s197{margin:0 0 14px!important}
+:is(#tkn-work,#tkn-work-sv) .s198{margin:0 0 28px!important}
+@media (max-width:799px){:is(#tkn-work,#tkn-work-sv) .tkn-row{row-gap:24px}}
