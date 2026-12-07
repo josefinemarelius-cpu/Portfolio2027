@@ -132,7 +132,9 @@
     document.querySelectorAll('[data-slide-count="' + id + '"]').forEach(function (out) {
       var word = out.getAttribute('data-count-lang') === 'sv' ? 'Skärm ' : 'Screen ';
       var of = out.getAttribute('data-count-lang') === 'sv' ? ' av ' : ' of ';
-      out.textContent = word + (c.index + 1) + of + c.count;
+      var box = out.closest('[aria-roledescription]');
+      var cur = box && box.querySelector('[data-slide="' + id + '"][data-index="' + c.index + '"] figcaption');
+      out.textContent = word + (c.index + 1) + of + c.count + (cur ? ': ' + cur.textContent.trim() : '');
     });
   }
 
